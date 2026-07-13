@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Viking Translator</title>
+
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="runes">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ</div>
+
+        <h1>Vököng Translator</h1>
+
+        <p>Translate the realms into total legit norse</p>
+        <p>Trönslötö thö rölms öntö tötöl lögöt nörsö</p>
+      </header>
+
+      <!-- TAB MENU -->
+
+      <nav class="tabs">
+
+        <button class="tab active" data-target="translator">
+          ⚔
+          <span>Trönslötö</span>
+        </button>
+
+        <button class="tab" data-target="website">
+          🌐
+          <span>Rölm</span>
+        </button>
+
+        <button class="tab" data-target="lorem">
+          📜
+          <span>Löröm Öpsöm</span>
+        </button>
+      </nav>
+
+      <!-- TEXT TRANSLATOR -->
+
+      <section id="translator" class="panel active">
+        <h2>Rune Translator</h2>
+
+        <textarea
+          id="inputText"
+          placeholder="Write your words here..."
+        ></textarea>
+
+        <button id="translateText" class="gold-button">Translate</button>
+
+        <textarea
+          id="outputText"
+          readonly
+          placeholder="Your Norse translation appears here..."
+        ></textarea>
+      </section>
+
+      <!-- WEBSITE TRANSLATION -->
+
+      <section id="website" class="panel">
+        <h2>Website Translation</h2>
+
+        <p>Transform any webpage into the ancient Vököng tongue.</p>
+
+        <button id="translateWebsite" class="gold-button">Cast Translation</button>
+
+        <div class="status"></div>
+      </section>
+
+      <!-- LOREM GENERATOR -->
+
+      <section id="lorem" class="panel">
+        <h2>Scröll Generator</h2>
+
+        <p>Create a Viking scroll (lorem ipsum) of random Norse text.</p>
+
+        <label>
+          Paragraphs:
+
+          <strong id="paragraphAmount"> 5 </strong>
+        </label>
+
+        <input id="paragraphSlider" type="range" min="1" max="20" value="5" />
+
+        <button id="generateLorem" class="gold-button">Create Scröll</button>
+
+        <div class="status" id="loremStatus"></div>
+      </section>
+    </div>
+
+    <script src="popup.js"></script>
+    <script src="../src/translator.js"></script>
+    <script src="../src/lorem.js"></script>
+  </body>
+</html>
